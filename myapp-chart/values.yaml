@@ -1,0 +1,14 @@
+replicaCount: 6
+
+image:
+  repository: 227295996532.dkr.ecr.us-east-1.amazonaws.com/sampleapp
+  tag: cf622df
+  pullPolicy: IfNotPresent
+
+service:
+  type: LoadBalancer
+  port: 80
+  targetPort: 5000
+
+containerPort: 5000
+
